@@ -257,7 +257,7 @@ const PEOPLE_GROUPS = [
                 name: "Yunseong Cho",
                 role: "",
                 degree: "M.S. Alumni(MDS) | 2025",
-                current: "PIXXGEN",
+                current: "Hallym University Medical Center",
                 email: "",
                 interests: "",
                 homepage: ""
