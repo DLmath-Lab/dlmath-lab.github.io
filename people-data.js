@@ -105,6 +105,15 @@ const PEOPLE_GROUPS = [
                 email: "jin126700@korea.ac.kr",
                 interests: "Deep learning,  Reinforcemnt learning",
                 homepage: ""
+            },
+            {
+                name: "Jehui KIm",
+                role: "",
+                degree: "",
+                current: "",
+                email: "rlawpgml04@gmail.com",
+                interests: "TDA, Deep Learning",
+                homepage: ""
             }
         ]
     },
@@ -155,15 +164,6 @@ const PEOPLE_GROUPS = [
                 current: "",
                 email: "rareuniv1@korea.ac.kr",
                 interests: "Deep Learning, AI Security",
-                homepage: ""
-            },
-            {
-                name: "Jehui KIm",
-                role: "",
-                degree: "",
-                current: "",
-                email: "rlawpgml04@gmail.com",
-                interests: "TDA, Deep Learning",
                 homepage: ""
             },
             {
