@@ -96,6 +96,15 @@ const PEOPLE_GROUPS = [
                 email: "kimyh0721@korea.ac.kr",
                 interests: "Reinforcement Learning",
                 homepage: ""
+            },
+            {
+                name: "Kangmin Hong",
+                role: "",
+                degree: "",
+                current: "",
+                email: "jin126700@korea.ac.kr",
+                interests: "Deep learning,  Reinforcemnt learning",
+                homepage: ""
             }
         ]
     },
@@ -155,15 +164,6 @@ const PEOPLE_GROUPS = [
                 current: "",
                 email: "rlawpgml04@gmail.com",
                 interests: "TDA, Deep Learning",
-                homepage: ""
-            },
-            {
-                name: "Kangmin Hong",
-                role: "",
-                degree: "",
-                current: "",
-                email: "jin126700@korea.ac.kr",
-                interests: "Deep learning,  Reinforcemnt learning",
                 homepage: ""
             },
             {
